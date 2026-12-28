@@ -14,7 +14,7 @@ if test "$argv[1]" = --remove
     echo "The login screen is back to how it was."
     exit
 end
-type -q slick-greeter; or test -x /usr/bin/slick-greeter; or begin; echo "slick-greeter is not installed, so nothing was changed."; exit 1; end
+type -q slick-greeter; or test -x /usr/bin/slick-greeter -o -x /usr/sbin/slick-greeter; or begin; echo "slick-greeter is not installed, so nothing was changed."; exit 1; end
 
 set tmp (mktemp -d)
 for pair in login.conf:slick-greeter.conf login-gtk.css:gtk.css
