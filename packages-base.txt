@@ -10,6 +10,7 @@ tumbler
 gvfs
 firefox
 feh
+mpv
 scrot
 arandr
 polkit-gnome

@@ -33,7 +33,7 @@ On a fresh Debian, `git` is missing and your user may not use `sudo` yet. Run th
 - `bin/`: small helpers for window snapping, wallpaper, volume, brightness, screenshots, power menu.
 - `autostart.fish`: what starts at login.
 
-`default-apps.fish` sets which app opens music (Rhythmbox), pictures (gThumb), PDF and e-books (Atril), text (Mousepad) and office files (LibreOffice). Run it once after installing them.
+`default-apps.fish` sets which app opens music (Rhythmbox), videos (mpv), pictures (gThumb), PDF and e-books (Atril), text (Mousepad) and office files (LibreOffice). Run it once after installing them.
 
 `theme-all.fish` gives every app that can follow a theme the look of `settings.fish`. Run it once; later apps follow by themselves.
 

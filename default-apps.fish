@@ -16,6 +16,8 @@ end
 use org.gnome.Rhythmbox3,rhythmbox Music \
     audio/mpeg audio/mp3 audio/x-mp3 audio/flac audio/x-flac audio/ogg audio/x-vorbis+ogg audio/x-opus+ogg audio/opus audio/mp4 audio/x-m4a \
     audio/aac audio/wav audio/x-wav audio/vnd.wave audio/x-ms-wma
+use mpv Videos \
+    video/mp4 video/x-matroska video/webm video/quicktime video/x-msvideo video/mpeg video/x-flv video/x-ms-wmv video/ogg video/3gpp video/mp2t video/x-m4v
 # gThumb was rewritten for version 4, so look its launcher up instead of trusting one name
 set pictures (path basename /usr/share/applications/*.desktop | string match -rgi '^(.*gthumb)\.desktop$')[1]
 use (test -n "$pictures"; and echo $pictures; or echo org.gnome.gThumb) Pictures \

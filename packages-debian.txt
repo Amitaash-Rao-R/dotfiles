@@ -50,6 +50,7 @@ rhythmbox
 atril
 mousepad
 gthumb
+mpv
 libreoffice
 qt6ct
 qt5ct
