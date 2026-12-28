@@ -31,5 +31,6 @@ if test -f /etc/udev/rules.d/90-dotfiles-fan.rules
     echo "The fan permission is separate. To take it back too:  $root/fan.fish --remove"
     echo
 end
+type -q pacman; or exit
 echo "Packages added for this setup. Remove the ones you don't use elsewhere:"
 echo "  sudo pacman -Rs "(string join ' ' (for p in (string match -v -r '^(python|python-gobject|libpulse|xorg-xset)$' < $root/packages.txt); pacman -Q $p >/dev/null 2>&1; and echo $p; end))

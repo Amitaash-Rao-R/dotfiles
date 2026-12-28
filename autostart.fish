@@ -90,7 +90,13 @@ system_look
 $root/bin/wallpaper.fish restore
 bar
 once dunst
-test -x /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1; and /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 >/dev/null 2>&1 &
+# the window that asks for your password; every system has it somewhere else
+for agent in /usr/lib/{polkit-gnome,policykit-1-gnome}/polkit-gnome-authentication-agent-1 /usr/libexec/polkit-mate-authentication-agent-1 /usr/lib/*/polkit-mate/polkit-mate-authentication-agent-1 /usr/bin/lxpolkit
+    test -x $agent; or continue
+    command $agent >/dev/null 2>&1 &
+    disown 2>/dev/null
+    break
+end
 
 # tray icons: wait for the bar, and for anything the system starts by itself
 sleep 3

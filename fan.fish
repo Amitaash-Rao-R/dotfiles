@@ -1,8 +1,9 @@
 #!/usr/bin/env fish
 # Lets you switch the laptop's fan without a password (needed once). It belongs to the system, so this asks for your password.
-#   fan.fish            allow it: only the HP fan switch, and only for administrators of this laptop (group wheel)
+#   fan.fish            allow it: only the HP fan switch, and only for administrators of this laptop (group wheel, or sudo on Debian)
 #   fan.fish --remove   take the permission back
 set root (path dirname (path resolve (status filename)))
+set group (contains wheel (id -nG | string split ' '); and echo wheel; or echo sudo)
 set rule /etc/udev/rules.d/90-dotfiles-fan.rules
 
 function switch_file
@@ -21,10 +22,10 @@ if test "$argv[1]" = --remove
     exit
 end
 if test -z "$file"; echo "This laptop does not offer a fan switch to Linux, so nothing was changed."; exit 1; end
-if not contains wheel (id -nG | string split ' '); echo "Your user is not in the group wheel, so nothing was changed."; exit 1; end
+if not contains $group (id -nG | string split ' '); echo "Your user is not an administrator, so nothing was changed."; exit 1; end
 
-sudo install -Dm644 $root/templates/fan.rules $rule; or exit 1
+sed "s/wheel/$group/g" $root/templates/fan.rules | sudo tee $rule >/dev/null; or exit 1
 sudo udevadm control --reload
 # right now, without a restart
-sudo chgrp wheel $file; and sudo chmod g+w $file
+sudo chgrp $group $file; and sudo chmod g+w $file
 if test -w $file; echo "Done. The fan switch works now, and after every restart."; else; echo "It should work after a restart."; end

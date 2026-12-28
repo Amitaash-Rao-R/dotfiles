@@ -4,12 +4,16 @@ A forest green Openbox desktop: bar, launcher, notifications, window snapping, l
 
 ## Install
 
-On Arch or CachyOS, with any shell:
+On Arch, CachyOS or Debian 13, also without any desktop yet:
 
     git clone THE-ADDRESS-OF-THIS-REPOSITORY ~/dotfiles
     ~/dotfiles/install.sh
 
-It installs the packages, writes the config files (your old ones are kept) and sets the default apps. Then log out and pick Openbox. On other distributions it lists what is missing, and the look and shortcuts work once those programs are installed.
+It installs the packages, writes the config files (your old ones are kept) and sets the default apps. Then restart, or log out and pick Openbox.
+
+On a fresh Debian, `git` is missing and your user may not use `sudo` yet. Run this first, with the root password, then log out and in:
+
+    su -c "/usr/bin/apt-get install -y sudo git && /usr/sbin/usermod -aG sudo $USER" -
 
 `remove.fish` takes everything away again and restores what was there before.
 
@@ -23,7 +27,7 @@ It installs the packages, writes the config files (your old ones are kept) and s
 - `fan.fish`: lets you switch the fan without a password (asks for it once). `fan.fish --remove` undoes it.
 - `remove.fish`: takes everything away and restores what was there before.
 - `install.sh`: installs the packages below and runs `apply.fish`.
-- `packages-base.txt`: the desktop itself. `packages.txt`: what this setup adds to it.
+- `packages-base.txt`: the desktop itself. `packages.txt`: what this setup adds to it. `packages-debian.txt`: the same for Debian.
 - `templates/`: the config files, with @names@ filled in from settings.fish.
 - `bin/`: small helpers for window snapping, wallpaper, volume, brightness, screenshots, power menu.
 - `autostart.fish`: what starts at login.
