@@ -1,0 +1,5 @@
+# Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/templates/openbox-environment instead.
+# Qt apps (Prism Launcher and others) follow the GTK colors and dark mode
+export QT_QPA_PLATFORMTHEME=@qt_theme@
+# LibreOffice too
+export SAL_USE_VCLPLUGIN=gtk3

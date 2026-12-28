@@ -1,0 +1,13 @@
+/* Written by ~/dotfiles/login.fish. The login screen's own theme. */
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");
+* { border-radius: 0; }
+entry { background-color: #@panel@; background-image: none; color: #@text@; border: 1px solid #@ring@; box-shadow: none; caret-color: #@accent@; }
+entry:focus { border-color: #@accent@; box-shadow: none; }
+entry selection { background-color: #@accent@; color: #@on_accent@; }
+button { background-color: #@panel@; background-image: none; color: #@text@; border-color: #@border@; box-shadow: none; text-shadow: none; }
+button:hover { background-color: #@hover@; }
+button:active, button:checked { background-color: #@accent@; color: #@on_accent@; }
+menubar { background-color: #@bg@; color: #@text@; }
+menu, .menu { background-color: #@panel@; color: #@text@; border: 1px solid #@border@; }
+menuitem:hover { background-color: #@hover@; color: #@text@; }
+window.background, dialog { color: #@text@; }

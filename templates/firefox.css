@@ -1,0 +1,30 @@
+/* Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/templates/firefox.css instead. */
+/* Colors only: tabs, toolbar, address bar, menus. Both the older and the newer names Firefox uses are set. */
+:root:not([privatebrowsingmode]) {
+    --lwt-accent-color: #@bg@ !important; --lwt-accent-color-inactive: #@bg@ !important; --lwt-text-color: #@text@ !important;
+    --toolbox-bgcolor: #@bg@ !important; --toolbox-bgcolor-inactive: #@bg@ !important; --toolbox-textcolor: #@text@ !important; --toolbox-textcolor-inactive: #@dim@ !important;
+    --toolbox-background-color: #@bg@ !important; --toolbox-background-color-inactive: #@bg@ !important; --toolbox-text-color: #@text@ !important; --toolbox-text-color-inactive: #@dim@ !important;
+    --toolbar-bgcolor: #@panel@ !important; --toolbar-background-color: #@panel@ !important; --toolbar-color: #@text@ !important; --toolbar-text-color: #@text@ !important;
+    --toolbar-field-background-color: #@bg@ !important; --toolbar-field-color: #@text@ !important; --toolbar-field-text-color: #@text@ !important;
+    --toolbar-field-focus-background-color: #@bg@ !important; --toolbar-field-focus-color: #@text@ !important; --toolbar-field-focus-border-color: #@ring@ !important;
+    --tab-selected-bgcolor: #@hover@ !important; --tab-background-color-selected: #@hover@ !important; --tab-selected-textcolor: #@text@ !important; --tab-text-color-selected: #@text@ !important;
+    --arrowpanel-background: #@panel@ !important; --arrowpanel-color: #@text@ !important; --arrowpanel-border-color: #@border@ !important;
+    --panel-background: #@panel@ !important; --panel-background-color: #@panel@ !important; --panel-text-color: #@text@ !important; --panel-border-color: #@border@ !important;
+    --sidebar-background-color: #@bg@ !important; --sidebar-text-color: #@text@ !important; --sidebar-border-color: #@border@ !important;
+    --chrome-content-separator-color: #@border@ !important; --tabs-navbar-separator-color: transparent !important;
+    --urlbarView-highlight-background: #@hover@ !important; --urlbarView-highlight-color: #@text@ !important;
+}
+:root:not([privatebrowsingmode]) :is(#navigator-toolbox, #TabsToolbar, #toolbar-menubar) { background-color: #@bg@ !important; color: #@text@ !important; }
+:root:not([privatebrowsingmode]) #navigator-toolbox::after { appearance: none !important; background: transparent !important; }
+:root:not([privatebrowsingmode]) :is(#nav-bar, #PersonalToolbar) { background-color: #@panel@ !important; color: #@text@ !important; }
+:root:not([privatebrowsingmode]) :is(#urlbar-background, .urlbar-background, #searchbar) { background-color: #@bg@ !important; border-color: #@border@ !important; outline-color: #@ring@ !important; }
+:root:not([privatebrowsingmode]) .urlbarView { color: #@text@ !important; }
+:root:not([privatebrowsingmode]) .urlbarView-row:is([selected], :hover) > .urlbarView-row-inner,
+:root:not([privatebrowsingmode]) .urlbarView-row[selected] { background-color: #@hover@ !important; color: #@text@ !important; }
+:root:not([privatebrowsingmode]) .urlbarView-row :is(.urlbarView-action, .urlbarView-url) { color: #@accent@ !important; }
+menupopup, panel { --panel-background: #@panel@ !important; --panel-background-color: #@panel@ !important; --panel-color: #@text@ !important; --panel-text-color: #@text@ !important; --panel-border-color: #@border@ !important; }
+:is(menupopup, panel)::part(content) { background-color: #@panel@ !important; color: #@text@ !important; }
+:is(menu, menuitem)[_moz-menuactive]:not([disabled]) { background-color: #@hover@ !important; color: #@text@ !important; }
+:root:not([privatebrowsingmode]) { --focus-outline-color: #@ring@ !important; --color-accent-primary: #@accent@ !important; --urlbarView-background: #@bg@ !important;
+    --toolbar-field-background-color-focus: #@bg@ !important; --toolbar-field-focus-bgcolor: #@bg@ !important; --toolbar-field-text-color-focus: #@text@ !important; --toolbar-field-border-color-focus: #@ring@ !important;
+    --urlbar-background-color: #@bg@ !important; --urlbar-background-color-focus: #@bg@ !important; --urlbar-popover-background-color: #@bg@ !important; --urlbarView-background-color: #@bg@ !important; }

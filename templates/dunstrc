@@ -1,0 +1,51 @@
+# Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/templates/dunstrc instead.
+[global]
+    indicate_hidden = no
+    # always on the laptop, never on a projector
+    follow = none
+    monitor = 0
+    origin = top-right
+    offset = (16, @popup_top@)
+    width = 360
+    notification_limit = 10
+    gap_size = 0
+    # exact pixels: with a guessed scale some outlines disappear
+    scale = 1
+    separator_height = 1
+    padding = 14
+    horizontal_padding = 16
+    frame_width = 1
+    frame_color = "#@ring@"
+    separator_color = frame
+    corner_radius = 0
+    font = @font@ @size_ui@
+    markup = full
+    format = "<b>%s</b>\n%b"
+    max_icon_size = 48
+    progress_bar_height = 8
+    progress_bar_frame_width = 0
+    progress_bar_min_width = 326
+    progress_bar_max_width = 326
+    show_indicators = no
+    highlight = "#@accent@"
+    mouse_left_click = do_action, close_current
+    mouse_right_click = close_current
+[urgency_low]
+    background = "#@bg@"
+    foreground = "#@dim@"
+    timeout = 4
+[urgency_normal]
+    background = "#@bg@"
+    foreground = "#@text@"
+    timeout = 6
+[urgency_critical]
+    override_pause_level = 100
+    background = "#@bg@"
+    foreground = "#@text@"
+    frame_color = "#@warn@"
+    timeout = 0
+
+# volume, brightness and lock keys: always visible, also over games and videos
+[osd]
+    appname = osd
+    override_pause_level = 100

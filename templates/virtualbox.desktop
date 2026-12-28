@@ -1,0 +1,14 @@
+# Written by ~/dotfiles/apply.fish. It replaces the entry that comes with VirtualBox, only for you.
+# VirtualBox ignores the theme setting of this desktop. Told that it runs in XFCE, it uses the GTK one, which is dark.
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Oracle VirtualBox
+GenericName=Virtual Machine
+Comment=Run several virtual systems on a single host computer
+Exec=env XDG_CURRENT_DESKTOP=openbox:XFCE VirtualBox %U
+Icon=virtualbox
+Terminal=false
+Categories=Emulator;System;
+Keywords=virtualization;
+MimeType=application/x-virtualbox-vbox;application/x-virtualbox-vbox-extpack;application/x-virtualbox-ovf;application/x-virtualbox-ova;

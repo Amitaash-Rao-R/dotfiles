@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Written by ~/dotfiles/apply.fish. Colors for text and code in Mousepad. -->
+<style-scheme id="forest" name="Forest" version="1.0">
+  <description>The colors of settings.fish</description>
+  <style name="text" foreground="#@text@" background="#@bg@"/>
+  <style name="selection" foreground="#@on_accent@" background="#@accent@"/>
+  <style name="selection-unfocused" foreground="#@text@" background="#@border@"/>
+  <style name="cursor" foreground="#@accent@"/>
+  <style name="current-line" background="#@panel@"/>
+  <style name="current-line-number" foreground="#@text@" background="#@panel@"/>
+  <style name="line-numbers" foreground="#@quiet@" background="#@bg@"/>
+  <style name="right-margin" foreground="#@border@" background="#@border@"/>
+  <style name="draw-spaces" foreground="#@border@"/>
+  <style name="bracket-match" foreground="#@accent@" bold="true" underline="low"/>
+  <style name="bracket-mismatch" foreground="#@warn@" bold="true"/>
+  <style name="search-match" foreground="#@on_accent@" background="#@btn_min@"/>
+  <style name="def:comment" foreground="#@quiet@" italic="true"/>
+  <style name="def:constant" foreground="#@btn_min@"/>
+  <style name="def:string" foreground="#@btn_max@"/>
+  <style name="def:special-char" foreground="#@btn_min@"/>
+  <style name="def:identifier" foreground="#@text@"/>
+  <style name="def:function" foreground="#@accent@"/>
+  <style name="def:statement" foreground="#@accent@" bold="true"/>
+  <style name="def:type" foreground="#@btn_min@"/>
+  <style name="def:preprocessor" foreground="#@warn@"/>
+  <style name="def:heading" foreground="#@accent@" bold="true"/>
+  <style name="def:link-text" foreground="#@accent@" underline="low"/>
+  <style name="def:error" foreground="#@warn@" underline="error"/>
+  <style name="def:warning" foreground="#@warn@"/>
+  <style name="def:note" foreground="#@btn_min@" bold="true"/>
+</style-scheme>

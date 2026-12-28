@@ -1,0 +1,56 @@
+# Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/templates/alacritty.toml instead.
+[general]
+live_config_reload = true
+
+[terminal.shell]
+program = "fish"
+
+[window]
+padding = { x = 12, y = 10 }
+dynamic_padding = true
+opacity = 1.0
+
+[font]
+size = @size_term@
+normal = { family = "@font_mono@" }
+
+[selection]
+save_to_clipboard = true
+
+[cursor]
+style = { shape = "Beam", blinking = "Off" }
+
+[mouse]
+hide_when_typing = true
+
+[colors.primary]
+background = "#@bg@"
+foreground = "#@text@"
+
+[colors.cursor]
+cursor = "#@accent@"
+text = "#@bg@"
+
+[colors.selection]
+background = "#@hover@"
+text = "#@text@"
+
+[colors.normal]
+black = "#26302a"
+red = "#e0988a"
+green = "#a3bf8c"
+yellow = "#d9c08a"
+blue = "#94b5b0"
+magenta = "#c4a9b8"
+cyan = "#8fc0a5"
+white = "#cfccba"
+
+[colors.bright]
+black = "#83917f"
+red = "#ebb0a3"
+green = "#bdd3a8"
+yellow = "#e6d2a6"
+blue = "#aecac5"
+magenta = "#d6c0cb"
+cyan = "#abd3bd"
+white = "#ece8d8"

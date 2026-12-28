@@ -1,0 +1,238 @@
+border.width: @border_w@
+padding.width: 8
+padding.height: 5
+window.handle.width: 0
+window.client.padding.width: @grip@
+window.client.padding.height: @grip@
+window.label.text.justify: center
+
+window.active.border.color: #@outline@
+window.inactive.border.color: #@outline_off@
+window.active.title.separator.color: #@title@
+window.inactive.title.separator.color: #@bg@
+window.active.title.bg: Flat Solid
+window.active.title.bg.color: #@title@
+window.inactive.title.bg: Flat Solid
+window.inactive.title.bg.color: #@bg@
+window.active.label.bg: Parentrelative
+window.active.label.text.color: #@text@
+window.inactive.label.bg: Parentrelative
+window.inactive.label.text.color: #@dim@
+window.active.button.iconify.unpressed.bg: Flat Solid
+window.active.button.iconify.unpressed.bg.color: #@btn_min@
+window.active.button.iconify.unpressed.image.color: #@btn_icon@
+window.active.button.iconify.unpressed.toggled.bg: Flat Solid
+window.active.button.iconify.toggled.unpressed.bg: Flat Solid
+window.active.button.iconify.unpressed.toggled.bg.color: #@btn_min@
+window.active.button.iconify.toggled.unpressed.bg.color: #@btn_min@
+window.active.button.iconify.unpressed.toggled.image.color: #@btn_icon@
+window.active.button.iconify.toggled.unpressed.image.color: #@btn_icon@
+window.active.button.iconify.hover.bg: Flat Solid
+window.active.button.iconify.hover.bg.color: #@text@
+window.active.button.iconify.hover.image.color: #@btn_icon@
+window.active.button.iconify.hover.toggled.bg: Flat Solid
+window.active.button.iconify.toggled.hover.bg: Flat Solid
+window.active.button.iconify.hover.toggled.bg.color: #@text@
+window.active.button.iconify.toggled.hover.bg.color: #@text@
+window.active.button.iconify.hover.toggled.image.color: #@btn_icon@
+window.active.button.iconify.toggled.hover.image.color: #@btn_icon@
+window.active.button.iconify.pressed.bg: Flat Solid
+window.active.button.iconify.pressed.bg.color: #@accent@
+window.active.button.iconify.pressed.image.color: #@btn_icon@
+window.active.button.iconify.pressed.toggled.bg: Flat Solid
+window.active.button.iconify.toggled.pressed.bg: Flat Solid
+window.active.button.iconify.pressed.toggled.bg.color: #@accent@
+window.active.button.iconify.toggled.pressed.bg.color: #@accent@
+window.active.button.iconify.pressed.toggled.image.color: #@btn_icon@
+window.active.button.iconify.toggled.pressed.image.color: #@btn_icon@
+window.active.button.iconify.disabled.bg: Flat Solid
+window.active.button.iconify.disabled.bg.color: #@border@
+window.active.button.iconify.disabled.image.color: #@quiet@
+window.inactive.button.iconify.unpressed.bg: Flat Solid
+window.inactive.button.iconify.unpressed.bg.color: #@border@
+window.inactive.button.iconify.unpressed.image.color: #@dim@
+window.inactive.button.iconify.unpressed.toggled.bg: Flat Solid
+window.inactive.button.iconify.toggled.unpressed.bg: Flat Solid
+window.inactive.button.iconify.unpressed.toggled.bg.color: #@border@
+window.inactive.button.iconify.toggled.unpressed.bg.color: #@border@
+window.inactive.button.iconify.unpressed.toggled.image.color: #@dim@
+window.inactive.button.iconify.toggled.unpressed.image.color: #@dim@
+window.inactive.button.iconify.hover.bg: Flat Solid
+window.inactive.button.iconify.hover.bg.color: #@btn_min@
+window.inactive.button.iconify.hover.image.color: #@btn_icon@
+window.inactive.button.iconify.hover.toggled.bg: Flat Solid
+window.inactive.button.iconify.toggled.hover.bg: Flat Solid
+window.inactive.button.iconify.hover.toggled.bg.color: #@btn_min@
+window.inactive.button.iconify.toggled.hover.bg.color: #@btn_min@
+window.inactive.button.iconify.hover.toggled.image.color: #@btn_icon@
+window.inactive.button.iconify.toggled.hover.image.color: #@btn_icon@
+window.inactive.button.iconify.pressed.bg: Flat Solid
+window.inactive.button.iconify.pressed.bg.color: #@accent@
+window.inactive.button.iconify.pressed.image.color: #@btn_icon@
+window.inactive.button.iconify.pressed.toggled.bg: Flat Solid
+window.inactive.button.iconify.toggled.pressed.bg: Flat Solid
+window.inactive.button.iconify.pressed.toggled.bg.color: #@accent@
+window.inactive.button.iconify.toggled.pressed.bg.color: #@accent@
+window.inactive.button.iconify.pressed.toggled.image.color: #@btn_icon@
+window.inactive.button.iconify.toggled.pressed.image.color: #@btn_icon@
+window.inactive.button.iconify.disabled.bg: Flat Solid
+window.inactive.button.iconify.disabled.bg.color: #@panel@
+window.inactive.button.iconify.disabled.image.color: #@quiet@
+window.active.button.max.unpressed.bg: Flat Solid
+window.active.button.max.unpressed.bg.color: #@btn_max@
+window.active.button.max.unpressed.image.color: #@btn_icon@
+window.active.button.max.unpressed.toggled.bg: Flat Solid
+window.active.button.max.toggled.unpressed.bg: Flat Solid
+window.active.button.max.unpressed.toggled.bg.color: #@btn_max@
+window.active.button.max.toggled.unpressed.bg.color: #@btn_max@
+window.active.button.max.unpressed.toggled.image.color: #@btn_icon@
+window.active.button.max.toggled.unpressed.image.color: #@btn_icon@
+window.active.button.max.hover.bg: Flat Solid
+window.active.button.max.hover.bg.color: #@text@
+window.active.button.max.hover.image.color: #@btn_icon@
+window.active.button.max.hover.toggled.bg: Flat Solid
+window.active.button.max.toggled.hover.bg: Flat Solid
+window.active.button.max.hover.toggled.bg.color: #@text@
+window.active.button.max.toggled.hover.bg.color: #@text@
+window.active.button.max.hover.toggled.image.color: #@btn_icon@
+window.active.button.max.toggled.hover.image.color: #@btn_icon@
+window.active.button.max.pressed.bg: Flat Solid
+window.active.button.max.pressed.bg.color: #@accent@
+window.active.button.max.pressed.image.color: #@btn_icon@
+window.active.button.max.pressed.toggled.bg: Flat Solid
+window.active.button.max.toggled.pressed.bg: Flat Solid
+window.active.button.max.pressed.toggled.bg.color: #@accent@
+window.active.button.max.toggled.pressed.bg.color: #@accent@
+window.active.button.max.pressed.toggled.image.color: #@btn_icon@
+window.active.button.max.toggled.pressed.image.color: #@btn_icon@
+window.active.button.max.disabled.bg: Flat Solid
+window.active.button.max.disabled.bg.color: #@border@
+window.active.button.max.disabled.image.color: #@quiet@
+window.inactive.button.max.unpressed.bg: Flat Solid
+window.inactive.button.max.unpressed.bg.color: #@border@
+window.inactive.button.max.unpressed.image.color: #@dim@
+window.inactive.button.max.unpressed.toggled.bg: Flat Solid
+window.inactive.button.max.toggled.unpressed.bg: Flat Solid
+window.inactive.button.max.unpressed.toggled.bg.color: #@border@
+window.inactive.button.max.toggled.unpressed.bg.color: #@border@
+window.inactive.button.max.unpressed.toggled.image.color: #@dim@
+window.inactive.button.max.toggled.unpressed.image.color: #@dim@
+window.inactive.button.max.hover.bg: Flat Solid
+window.inactive.button.max.hover.bg.color: #@btn_max@
+window.inactive.button.max.hover.image.color: #@btn_icon@
+window.inactive.button.max.hover.toggled.bg: Flat Solid
+window.inactive.button.max.toggled.hover.bg: Flat Solid
+window.inactive.button.max.hover.toggled.bg.color: #@btn_max@
+window.inactive.button.max.toggled.hover.bg.color: #@btn_max@
+window.inactive.button.max.hover.toggled.image.color: #@btn_icon@
+window.inactive.button.max.toggled.hover.image.color: #@btn_icon@
+window.inactive.button.max.pressed.bg: Flat Solid
+window.inactive.button.max.pressed.bg.color: #@accent@
+window.inactive.button.max.pressed.image.color: #@btn_icon@
+window.inactive.button.max.pressed.toggled.bg: Flat Solid
+window.inactive.button.max.toggled.pressed.bg: Flat Solid
+window.inactive.button.max.pressed.toggled.bg.color: #@accent@
+window.inactive.button.max.toggled.pressed.bg.color: #@accent@
+window.inactive.button.max.pressed.toggled.image.color: #@btn_icon@
+window.inactive.button.max.toggled.pressed.image.color: #@btn_icon@
+window.inactive.button.max.disabled.bg: Flat Solid
+window.inactive.button.max.disabled.bg.color: #@panel@
+window.inactive.button.max.disabled.image.color: #@quiet@
+window.active.button.close.unpressed.bg: Flat Solid
+window.active.button.close.unpressed.bg.color: #@btn_close@
+window.active.button.close.unpressed.image.color: #@btn_icon@
+window.active.button.close.unpressed.toggled.bg: Flat Solid
+window.active.button.close.toggled.unpressed.bg: Flat Solid
+window.active.button.close.unpressed.toggled.bg.color: #@btn_close@
+window.active.button.close.toggled.unpressed.bg.color: #@btn_close@
+window.active.button.close.unpressed.toggled.image.color: #@btn_icon@
+window.active.button.close.toggled.unpressed.image.color: #@btn_icon@
+window.active.button.close.hover.bg: Flat Solid
+window.active.button.close.hover.bg.color: #@text@
+window.active.button.close.hover.image.color: #@btn_icon@
+window.active.button.close.hover.toggled.bg: Flat Solid
+window.active.button.close.toggled.hover.bg: Flat Solid
+window.active.button.close.hover.toggled.bg.color: #@text@
+window.active.button.close.toggled.hover.bg.color: #@text@
+window.active.button.close.hover.toggled.image.color: #@btn_icon@
+window.active.button.close.toggled.hover.image.color: #@btn_icon@
+window.active.button.close.pressed.bg: Flat Solid
+window.active.button.close.pressed.bg.color: #@accent@
+window.active.button.close.pressed.image.color: #@btn_icon@
+window.active.button.close.pressed.toggled.bg: Flat Solid
+window.active.button.close.toggled.pressed.bg: Flat Solid
+window.active.button.close.pressed.toggled.bg.color: #@accent@
+window.active.button.close.toggled.pressed.bg.color: #@accent@
+window.active.button.close.pressed.toggled.image.color: #@btn_icon@
+window.active.button.close.toggled.pressed.image.color: #@btn_icon@
+window.active.button.close.disabled.bg: Flat Solid
+window.active.button.close.disabled.bg.color: #@border@
+window.active.button.close.disabled.image.color: #@quiet@
+window.inactive.button.close.unpressed.bg: Flat Solid
+window.inactive.button.close.unpressed.bg.color: #@border@
+window.inactive.button.close.unpressed.image.color: #@dim@
+window.inactive.button.close.unpressed.toggled.bg: Flat Solid
+window.inactive.button.close.toggled.unpressed.bg: Flat Solid
+window.inactive.button.close.unpressed.toggled.bg.color: #@border@
+window.inactive.button.close.toggled.unpressed.bg.color: #@border@
+window.inactive.button.close.unpressed.toggled.image.color: #@dim@
+window.inactive.button.close.toggled.unpressed.image.color: #@dim@
+window.inactive.button.close.hover.bg: Flat Solid
+window.inactive.button.close.hover.bg.color: #@btn_close@
+window.inactive.button.close.hover.image.color: #@btn_icon@
+window.inactive.button.close.hover.toggled.bg: Flat Solid
+window.inactive.button.close.toggled.hover.bg: Flat Solid
+window.inactive.button.close.hover.toggled.bg.color: #@btn_close@
+window.inactive.button.close.toggled.hover.bg.color: #@btn_close@
+window.inactive.button.close.hover.toggled.image.color: #@btn_icon@
+window.inactive.button.close.toggled.hover.image.color: #@btn_icon@
+window.inactive.button.close.pressed.bg: Flat Solid
+window.inactive.button.close.pressed.bg.color: #@accent@
+window.inactive.button.close.pressed.image.color: #@btn_icon@
+window.inactive.button.close.pressed.toggled.bg: Flat Solid
+window.inactive.button.close.toggled.pressed.bg: Flat Solid
+window.inactive.button.close.pressed.toggled.bg.color: #@accent@
+window.inactive.button.close.toggled.pressed.bg.color: #@accent@
+window.inactive.button.close.pressed.toggled.image.color: #@btn_icon@
+window.inactive.button.close.toggled.pressed.image.color: #@btn_icon@
+window.inactive.button.close.disabled.bg: Flat Solid
+window.inactive.button.close.disabled.bg.color: #@panel@
+window.inactive.button.close.disabled.image.color: #@quiet@
+window.active.client.color: #@title@
+window.inactive.client.color: #@bg@
+
+menu.border.width: 1
+menu.border.color: #@ring@
+menu.overlap.x: -2
+menu.separator.width: 1
+menu.separator.padding.width: 8
+menu.separator.padding.height: 5
+menu.separator.color: #@border@
+menu.title.bg: Flat Solid
+menu.title.bg.color: #@bg@
+menu.title.text.color: #@accent@
+menu.title.text.justify: left
+menu.items.bg: Flat Solid
+menu.items.font: shadow=y:shadowtint=0:shadowoffset=8
+menu.items.bg.color: #@bg@
+menu.items.text.color: #@text@
+menu.items.disabled.text.color: #@dim@
+menu.items.active.bg: Flat Solid
+menu.items.active.bg.color: #@hover@
+menu.items.active.text.color: #@accent@
+
+osd.border.width: 1
+osd.border.color: #@ring@
+osd.bg: Flat Solid
+osd.bg.color: #@bg@
+osd.label.bg: Parentrelative
+osd.label.text.color: #@text@
+osd.active.label.text.color: #@accent@
+osd.active.label.bg: Flat Solid
+osd.active.label.bg.color: #@hover@
+osd.inactive.label.text.color: #@dim@
+osd.inactive.label.bg: Parentrelative
+osd.hilight.bg: Flat Solid
+osd.hilight.bg.color: #@accent@
+osd.unhilight.bg: Flat Solid
+osd.unhilight.bg.color: #@border@

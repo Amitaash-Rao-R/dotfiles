@@ -1,0 +1,3 @@
+# Written by ~/dotfiles/fan.fish. "fan.fish --remove" takes it away again.
+# HP fan: let the wheel group switch between full speed and automatic
+ACTION=="add", SUBSYSTEM=="hwmon", ATTR{name}=="hp", RUN+="/usr/bin/chgrp wheel /sys%p/pwm1_enable", RUN+="/usr/bin/chmod g+w /sys%p/pwm1_enable"

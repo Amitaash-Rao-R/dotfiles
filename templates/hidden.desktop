@@ -1,0 +1,5 @@
+# Written by ~/dotfiles/apply.fish. Stops the old tray icon from starting; the bar has its own.
+[Desktop Entry]
+Type=Application
+Name=Off
+Hidden=true

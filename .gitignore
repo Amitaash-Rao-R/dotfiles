@@ -1,0 +1,8 @@
+.installed
+.shortcuts
+.wallpaper
+.lock.png
+backup/
+.icons
+bin/__pycache__/
+*.new

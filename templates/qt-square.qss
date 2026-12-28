@@ -1,0 +1,44 @@
+/* Written by ~/dotfiles/apply.fish. Square corners and the same accents as in the other apps. */
+QPushButton { background-color: #@panel@; color: #@text@; border: 1px solid #@border@; border-radius: 0; padding: 5px 14px; }
+QPushButton:hover { background-color: #@hover@; }
+QPushButton:pressed, QPushButton:checked { background-color: #@accent@; color: #@on_accent@; }
+QPushButton:default { border-color: #@ring@; }
+QPushButton:disabled { color: #@quiet@; }
+QPushButton:flat { background-color: transparent; border-color: transparent; }
+QPushButton:flat:hover { background-color: #@hover@; }
+QMenu { background-color: #@panel@; color: #@text@; border: 1px solid #@ring@; }
+QMenu::item { padding: 5px 24px 5px 28px; }
+QMenu::item:selected { background-color: #@hover@; }
+QMenu::item:disabled { color: #@quiet@; }
+QMenu::separator { height: 1px; background-color: #@border@; margin: 4px 0; }
+QMenuBar { background-color: #@bg@; color: #@text@; }
+QMenuBar::item { padding: 4px 8px; background: transparent; }
+QMenuBar::item:selected { background-color: #@hover@; }
+QToolTip { background-color: #@panel@; color: #@text@; border: 1px solid #@ring@; padding: 3px; }
+QTabBar::tab { background-color: #@bg@; color: #@dim@; border: none; border-bottom: 3px solid transparent; padding: 6px 14px; }
+QTabBar::tab:hover { background-color: #@hover@; color: #@text@; }
+QTabBar::tab:selected { color: #@text@; border-bottom-color: #@accent@; }
+QTabWidget::pane { border: 1px solid #@border@; }
+QHeaderView::section { background-color: #@panel@; color: #@dim@; border: none; border-right: 1px solid #@border@; border-bottom: 1px solid #@border@; padding: 4px 6px; }
+QProgressBar { background-color: #@border@; color: #@text@; border: none; border-radius: 0; text-align: center; }
+QProgressBar::chunk { background-color: #@folder_back@; }
+QScrollBar { background-color: #@bg@; border: none; margin: 0; }
+QScrollBar:vertical { width: 12px; }
+QScrollBar:horizontal { height: 12px; }
+QScrollBar::handle { background-color: #@quiet@; border: none; border-radius: 0; margin: 2px; }
+QScrollBar::handle:vertical { min-height: 28px; }
+QScrollBar::handle:horizontal { min-width: 28px; }
+QScrollBar::handle:hover { background-color: #@dim@; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: none; }
+QLineEdit { background-color: #@panel@; color: #@text@; border: 1px solid #@border@; border-radius: 0; padding: 3px 5px; }
+QLineEdit:focus { border-color: #@ring@; }
+QLineEdit:disabled { color: #@quiet@; }
+QAbstractSpinBox QLineEdit, QComboBox QLineEdit, QAbstractItemView QLineEdit { border: none; padding: 0; background: transparent; }
+QCheckBox::indicator, QGroupBox::indicator, QAbstractItemView::indicator { width: 14px; height: 14px; border: 1px solid #@quiet@; background-color: #@panel@; }
+QCheckBox::indicator:checked, QGroupBox::indicator:checked, QAbstractItemView::indicator:checked { background-color: #@accent@; border-color: #@accent@; image: url("@qt_dir@/check.xpm"); }
+QCheckBox::indicator:indeterminate, QAbstractItemView::indicator:indeterminate { background-color: #@quiet@; }
+QRadioButton::indicator { width: 14px; height: 14px; border: 1px solid #@quiet@; border-radius: 8px; background-color: #@panel@; }
+QRadioButton::indicator:checked { border-color: #@accent@; background-color: qradialgradient(cx: 0.5, cy: 0.5, radius: 0.5, fx: 0.5, fy: 0.5, stop: 0 #@accent@, stop: 0.5 #@accent@, stop: 0.6 #@panel@, stop: 1 #@panel@); }
+QCheckBox::indicator:disabled, QRadioButton::indicator:disabled { border-color: #@border@; }
+QCheckBox::indicator:checked:disabled { background-color: #@border@; }

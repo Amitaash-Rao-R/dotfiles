@@ -1,0 +1,97 @@
+/* Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/templates/gtk3.css instead. */
+window, dialog, .background, stack, notebook > stack, toolbar, menubar, statusbar, headerbar, .titlebar, infobar > revealer > box {
+    background-color: #@bg@; background-image: none; color: #@text@; border-color: #@border@; box-shadow: none; }
+.view, iconview, treeview.view, textview text, list, scrolledwindow, viewport { background-color: #@bg@; color: #@text@; }
+.sidebar, .sidebar .view, placessidebar, placessidebar list { background-color: #@panel@; color: #@text@; }
+/* text doesn't touch the window edge */
+textview { padding: 6px 8px; }
+entry { background-color: #@panel@; background-image: none; color: #@text@; border-color: #@border@; box-shadow: none; }
+entry:focus { border-color: #@ring@; }
+button { background-color: #@panel@; background-image: none; color: #@text@; border-color: #@border@; box-shadow: none; text-shadow: none; }
+button.flat, toolbar button { background-color: transparent; border-color: transparent; }
+button:hover { background-color: #@hover@; }
+button:checked, button:active, button.suggested-action { background-color: #@accent@; color: #@on_accent@; }
+/* buttons that stay pressed: one-color icons, so they can be seen on the light green (the lock in Volume Control was yellow) */
+button.toggle image { -gtk-icon-style: symbolic; }
+button.destructive-action { background-color: #@warn@; color: #@on_accent@; }
+button.suggested-action:hover, button.destructive-action:hover { background-color: #@text@; color: #@on_accent@; }
+menu, .menu, .context-menu, popover, popover.background { background-color: #@panel@; color: #@text@; border: 1px solid #@ring@; }
+menuitem:hover, modelbutton:hover, row:hover { background-color: #@hover@; color: #@text@; }
+.view:selected, iconview:selected, treeview.view:selected, row:selected, selection, entry selection, textview text selection { background-color: #@accent@; color: #@on_accent@; }
+/* what you can't use right now is faded */
+button:disabled, entry:disabled, spinbutton:disabled, switch:disabled, scale:disabled { opacity: 0.45; }
+check:disabled, radio:disabled { background-color: #@bg@; border-color: #@border@; color: #@quiet@; }
+check:checked:disabled, radio:checked:disabled, check:indeterminate:disabled { background-color: #@border@; border-color: #@border@; color: #@quiet@; }
+button.flat:disabled, toolbar button:disabled, spinbutton:disabled button, spinbutton button:disabled { opacity: 1; }
+separator { background-color: #@border@; }
+/* only the thin line itself: the invisible part you can grab reaches under the things beside it */
+paned > separator { background-color: transparent; background-image: image(#@border@); background-clip: content-box; }
+
+scrollbar, scrollbar trough { background-color: #@bg@; border-color: transparent; }
+scrollbar slider { background-color: #@border@; }
+scrollbar slider:hover { background-color: #@ring@; }
+.sidebar .view:selected, .sidebar treeview.view:selected, placessidebar row:selected { background-color: #@hover@; color: #@accent@; }
+tooltip, tooltip.background { background-color: #@panel@; background-image: none; color: #@text@; border: 1px solid #@ring@; border-radius: 0; }
+tooltip label { color: #@text@; font-weight: bold; padding: 6px 10px; }
+check, radio { background-image: none; background-color: #@panel@; border-color: #@quiet@; color: #@on_accent@; box-shadow: none; }
+check:checked, radio:checked, check:indeterminate { background-image: none; background-color: #@accent@; border-color: #@accent@; color: #@on_accent@; }
+notebook > header { background-color: #@bg@; border-color: #@border@; }
+notebook > header tab { color: #@dim@; }
+notebook > header tab:checked { color: #@text@; box-shadow: inset 0 -3px #@accent@; }
+switch { background-image: none; background-color: #@border@; border-color: #@border@; }
+switch slider, scale slider { background-image: none; background-color: #@text@; border-color: #@border@; }
+scale trough, progressbar trough, levelbar trough { background-image: none; background-color: #@border@; border-color: #@border@; }
+levelbar block.filled { background-color: #@accent@; border-color: #@accent@; }
+spinbutton, combobox button { background-color: #@panel@; color: #@text@; border-color: #@border@; }
+treeview.view header button { background-color: #@panel@; color: #@dim@; border-color: #@border@; }
+frame > border, .frame { border-color: #@border@; }
+scale highlight, progressbar progress, progressbar trough progress, switch:checked { background-image: none; background-color: #@accent@; border-color: #@accent@; }
+calendar { background-color: #@bg@; color: #@text@; border: none; padding: 6px; }
+calendar.header, calendar.button { background-color: transparent; color: #@accent@; border: none; }
+calendar:selected { background-color: #@accent@; color: #@on_accent@; border-radius: 0; }
+calendar:indeterminate { color: #@quiet@; }
+calendar.highlight { color: #@dim@; }
+/* the box you draw to select several things: see-through, so the files under it stay visible */
+rubberband, .rubberband, .view.rubberband, .view .rubberband, iconview.rubberband, iconview.view.rubberband, treeview.view.rubberband, treeview.view rubberband, .content-view .rubberband, .content-view.rubberband, flowbox rubberband {
+    background-color: alpha(#@accent@, 0.22); background-image: none; border: 1px solid #@ring@; border-radius: 0; }
+/* tabs under the mouse */
+notebook > header tab, notebook > header tab:checked { background-color: transparent; background-image: none; }
+notebook > header tab:hover, notebook > header tab:checked:hover { background-color: #@hover@; background-image: none; color: #@text@; }
+/* selected files keep their icon colors while a menu or dialog is open */
+.view:active, iconview:active, .view:selected:backdrop, iconview:selected:backdrop, treeview.view:selected:backdrop { background-color: #@accent@; color: #@on_accent@; }
+/* leftovers of the standard blue */
+menubar > menuitem:hover { background-color: #@hover@; box-shadow: inset 0 -3px #@accent@; }
+*:link, *:visited, link, button.link, button.link > label { color: #@accent@; }
+/* windows that draw their own title bar */
+headerbar button.titlebutton, .titlebar button.titlebutton { min-width: 22px; min-height: 22px; padding: 0; margin: 0 2px; border: none; color: #@btn_icon@;
+    background-color: transparent; background-size: 22px 22px; background-position: center; background-repeat: no-repeat; }
+button.titlebutton image { -gtk-icon-transform: scale(1.3); }
+button.titlebutton.minimize { background-image: image(#@btn_min@); }
+button.titlebutton.maximize { background-image: image(#@btn_max@); }
+button.titlebutton.close { background-image: image(#@btn_close@); }
+button.titlebutton:backdrop { background-image: image(#@border@); color: #@dim@; }
+button.titlebutton:hover { background-color: transparent; background-image: image(#@text@); color: #@btn_icon@; }
+button.titlebutton:active { background-color: transparent; background-image: image(#@accent@); color: #@btn_icon@; }
+decoration, .solid-csd decoration, .solid-csd decoration:backdrop { background-color: #@bg@; border-radius: 0; box-shadow: inset 0 0 0 2px #@border@; }
+/* small info boxes that float over a list, like the song count in Rhythmbox */
+.floating-bar { background-color: #@panel@; color: #@dim@; border: 1px solid #@border@; }
+/* the panel with the other screens */
+#screens { border: 1px solid #@ring@; padding: 16px; }
+#screens #picture { border: 2px solid #@border@; background-color: #@bg@; }
+#screens #picture:hover, #screens #picture:drop(active) { border-color: #@accent@; }
+#screens #line { border: 1px solid transparent; padding: 4px; }
+#screens #line:drop(active) { border-color: #@accent@; }
+#screens #app { padding: 6px; border-bottom: 3px solid transparent; }
+#screens #app.over { background-color: #@hover@; }
+#screens #app.there { border-bottom-color: #@accent@; }
+#screens #name { color: #@dim@; }
+/* the calendar above the clock */
+#bar-calendar { border: 1px solid #@ring@; padding: 13px; }
+#bar-calendar grid label { padding: 6px 9px; }
+#bar-calendar label.head { color: #@dim@; }
+#bar-calendar label.other { color: #@quiet@; }
+#bar-calendar label.today { background-color: #@accent@; color: #@on_accent@; font-weight: bold; }
+#bar-calendar #month { font-weight: bold; }
+/* square corners everywhere; only the round choice buttons stay round, so you can tell them from checkboxes */
+* { border-radius: 0; }
+radio { border-radius: 100%; }

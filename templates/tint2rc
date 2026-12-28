@@ -1,0 +1,209 @@
+# Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/templates/tint2rc instead.
+# 1: bar
+rounded = 0
+border_width = 0
+background_color = #@bg@ 100
+border_color = #@bg@ 100
+# 2: window button, workspace
+rounded = 0
+border_width = 0
+background_color = #@bg@ 0
+border_color = #@bg@ 0
+background_color_hover = #@hover@ 100
+# 3: active window button
+rounded = 0
+border_width = 0
+background_color = #@hover@ 100
+border_color = #@hover@ 100
+# 4: active workspace
+rounded = 0
+border_width = 0
+background_color = #@accent@ 100
+border_color = #@accent@ 100
+# 5: tooltip
+rounded = 0
+border_width = 1
+background_color = #@panel@ 100
+border_color = #@ring@ 100
+# 6: window asking for attention
+rounded = 0
+border_width = 0
+background_color = #@warn@ 45
+border_color = #@warn@ 45
+
+panel_items = PETEEEEESECP
+panel_size = 100% @bar_height@
+panel_margin = 0 0
+panel_padding = 10 5 12
+panel_background_id = 1
+panel_position = bottom center horizontal
+panel_monitor = primary
+taskbar_hide_different_monitor = 1
+panel_layer = normal
+panel_dock = 0
+panel_window_name = tint2
+wm_menu = 1
+strut_policy = follow_size
+autohide = 0
+mouse_effects = 1
+font_shadow = 0
+
+button = new
+button_text = 󰀻
+button_font = Symbols Nerd Font @size_glyph@
+button_font_color = #@accent@ 100
+button_tooltip = All apps
+button_background_id = 2
+button_padding = @pad_apps@ 0
+button_lclick_command = rofi -show drun
+
+taskbar_mode = single_desktop
+taskbar_padding = 0 0 6
+taskbar_background_id = 0
+taskbar_active_background_id = 0
+taskbar_name = 0
+taskbar_name_padding = 13 3
+taskbar_name_background_id = 2
+taskbar_name_active_background_id = 4
+taskbar_name_font = @font@ Bold @size_big@
+taskbar_name_font_color = #@dim@ 100
+taskbar_name_active_font_color = #@on_accent@ 100
+taskbar_distribute_size = 0
+taskbar_hide_inactive_tasks = 0
+taskbar_always_show_all_desktop_tasks = 0
+taskbar_sort_order = none
+
+task_text = @bar_names@
+task_icon = 1
+task_centered = 1
+task_maximum_size = @bar_task_w@ @task_h@
+task_padding = 8 @task_pad@ 8
+task_font = @font@ @size_small@
+task_font_color = #@dim@ 100
+task_active_font_color = #@text@ 100
+task_background_id = 2
+task_active_background_id = 3
+task_urgent_background_id = 6
+task_iconified_background_id = 2
+task_iconified_icon_asb = 55 0 0
+task_tooltip = 1
+task_thumbnail = 0
+urgent_nb_of_blink = 0
+mouse_left = toggle_iconify
+mouse_middle = close
+mouse_right = none
+mouse_scroll_up = none
+mouse_scroll_down = none
+
+execp = new
+execp_command = @bin@/bar-workspaces.py
+execp_continuous = 1
+execp_interval = 0
+execp_has_icon = 1
+execp_padding = 0 0
+execp_background_id = 0
+execp_tooltip = Workspaces
+execp_lclick_command = @bin@/bar-workspaces.py click
+
+execp = new
+execp_command = @bin@/bar-light.fish
+execp_continuous = 1
+execp_interval = 0
+execp_markup = 1
+execp_font = Symbols Nerd Font @size_big@
+execp_font_color = #@text@ 100
+execp_padding = 7 0
+execp_background_id = 2
+execp_uwheel_command = @bin@/osd.fish light up
+execp_dwheel_command = @bin@/osd.fish light down
+
+execp = new
+execp_command = @bin@/bar-volume.fish
+execp_continuous = 1
+execp_interval = 0
+execp_markup = 1
+execp_font = Symbols Nerd Font @size_big@
+execp_font_color = #@text@ 100
+execp_padding = 7 0
+execp_background_id = 2
+execp_lclick_command = pavucontrol
+execp_mclick_command = @bin@/osd.fish volume mute
+execp_rclick_command = @bin@/osd.fish volume mute
+execp_uwheel_command = @bin@/osd.fish volume up
+execp_dwheel_command = @bin@/osd.fish volume down
+
+execp = new
+execp_command = @bin@/bar-wifi.fish
+execp_continuous = 1
+execp_interval = 0
+execp_markup = 1
+execp_font = Symbols Nerd Font @size_big@
+execp_font_color = #@text@ 100
+execp_padding = 7 0
+execp_background_id = 2
+execp_lclick_command = @bin@/wifi-menu.fish
+execp_rclick_command = nm-connection-editor
+
+execp = new
+execp_command = @bin@/power-mode.py
+execp_continuous = 1
+execp_interval = 0
+execp_markup = 1
+execp_font = Symbols Nerd Font @size_big@
+execp_font_color = #@text@ 100
+execp_padding = 7 0
+execp_background_id = 2
+execp_lclick_command = @bin@/power-mode.py menu
+execp_mclick_command = @bin@/power-mode.py next
+execp_rclick_command = @bin@/power-mode.py fan
+
+execp = new
+execp_command = @bin@/bar-awake.fish
+execp_continuous = 1
+execp_interval = 0
+execp_markup = 1
+execp_font = Symbols Nerd Font @size_big@
+execp_font_color = #@text@ 100
+execp_padding = 7 0
+execp_background_id = 2
+execp_lclick_command = @bin@/awake.py toggle
+
+systray_padding = 4 4 14
+systray_background_id = 0
+systray_sort = ascending
+systray_icon_size = 24
+systray_icon_asb = 100 0 0
+
+execp = new
+execp_command = @bin@/bar-battery.fish
+execp_continuous = 1
+execp_interval = 0
+execp_markup = 1
+execp_font = @font@ @size_ui@
+execp_font_color = #@text@ 100
+execp_padding = 4 0
+execp_background_id = 0
+
+time1_format = @clock@
+time1_font = @font@ Bold @size_big@
+clock_font_color = #@text@ 100
+clock_padding = 8 0
+clock_background_id = 2
+clock_tooltip = @clock_tip@
+clock_lclick_command = @bin@/month.py
+
+button = new
+button_text = 󰐥
+button_font = Symbols Nerd Font @size_big@
+button_font_color = #@text@ 100
+button_tooltip = Power
+button_background_id = 2
+button_padding = @pad_power@ 0
+button_lclick_command = @bin@/power.fish
+
+tooltip_show_timeout = 0.4
+tooltip_hide_timeout = 0.1
+tooltip_padding = 16 10
+tooltip_background_id = 5
+tooltip_font_color = #@text@ 100
+tooltip_font = @font@ Bold @size_ui@

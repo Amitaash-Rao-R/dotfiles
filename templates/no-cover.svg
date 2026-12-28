@@ -1,0 +1,8 @@
+<!-- Written by ~/dotfiles/apply.fish. Shown by Rhythmbox when a song has no cover picture (its own one is bright white). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <rect width="48" height="48" fill="#@panel@"/>
+  <path d="M19 33V15l14-3v18" fill="none" stroke="#@quiet@" stroke-width="2.5"/>
+  <path d="M19 19l14-3" stroke="#@quiet@" stroke-width="2.5"/>
+  <ellipse cx="15.8" cy="33" rx="4.4" ry="3.4" fill="#@quiet@"/>
+  <ellipse cx="29.8" cy="30" rx="4.4" ry="3.4" fill="#@quiet@"/>
+</svg>

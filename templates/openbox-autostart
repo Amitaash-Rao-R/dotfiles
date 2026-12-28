@@ -1,0 +1,2 @@
+# Written by ~/dotfiles/apply.fish. Edit ~/dotfiles/autostart.fish instead.
+fish "@bin@/../autostart.fish" &
