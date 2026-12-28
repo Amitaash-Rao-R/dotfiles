@@ -7,9 +7,10 @@ source $root/settings.fish
 set conf /etc/lightdm/slick-greeter.conf
 set theme /usr/share/themes/dotfiles-login
 set pic /usr/share/backgrounds/dotfiles-login.png
+set user_list /etc/lightdm/lightdm.conf.d/50-dotfiles.conf
 
 if test "$argv[1]" = --remove
-    sudo rm -rf $theme $pic
+    sudo rm -rf $theme $pic $user_list
     if test -f $conf.before-dotfiles; sudo mv $conf.before-dotfiles $conf; else if grep -qs 'dotfiles/login.fish' $conf; sudo rm -f $conf; end
     echo "The login screen is back to how it was."
     exit
@@ -36,5 +37,10 @@ if test -f $conf; and not grep -q 'dotfiles/login.fish' $conf; sudo cp $conf $co
 sudo install -Dm644 $tmp/gtk.css $theme/gtk-3.0/gtk.css; or exit 1
 test -s $tmp/login.png; and sudo install -Dm644 $tmp/login.png $pic
 sudo install -Dm644 $tmp/slick-greeter.conf $conf; or exit 1
+# Debian hides the list of users, so you would have to type your name
+if test -f /usr/share/lightdm/lightdm.conf.d/01_debian.conf
+    begin; echo "[Seat:*]"; echo greeter-hide-users=false; end > $tmp/users.conf
+    sudo install -Dm644 $tmp/users.conf $user_list; or exit 1
+end
 rm -r $tmp
 echo "Done. You will see it the next time you log out."
