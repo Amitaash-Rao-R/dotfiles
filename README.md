@@ -6,7 +6,7 @@ A forest green Openbox desktop: bar, launcher, notifications, window snapping, l
 
 On Arch, CachyOS or Debian 13, also without any desktop yet:
 
-    git clone THE-ADDRESS-OF-THIS-REPOSITORY ~/dotfiles
+    git clone https://github.com/Amitaash-Rao-R/dotfiles.git ~/dotfiles
     ~/dotfiles/install.sh
 
 It installs the packages, writes the config files (your old ones are kept) and sets the default apps. Then restart, or log out and pick Openbox.
@@ -22,6 +22,7 @@ On a fresh Debian, `git` is missing and your user may not use `sudo` yet. Run th
 - `my-settings.fish`: your changes to colors, fonts, sizes, apps. Edit this; updates never touch it.
 - `my-keys.fish`: your own shortcuts. Edit this; updates never touch it.
 - `settings.fish`, `keys.fish`: the standard values, replaced by updates.
+- `update.fish`: gets the newest version from GitHub and applies it. It never commits or pushes.
 - `apply.fish`: builds the real config files. Run it after an edit, or press Super+Shift+R.
 - `login.fish`: gives the login screen the same look (asks for your password). `login.fish --remove` undoes it.
 - `fan.fish`: lets you switch the fan without a password (asks for it once). `fan.fish --remove` undoes it.
