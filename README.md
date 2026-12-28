@@ -25,7 +25,7 @@ On a fresh Debian, `git` is missing and your user may not use `sudo` yet. Run th
 - `update.fish`: gets the newest version from GitHub and applies it. It never commits or pushes.
 - `apply.fish`: builds the real config files. Run it after an edit, or press Super+Shift+R.
 - `login.fish`: gives the login screen the same look (asks for your password). `login.fish --remove` undoes it.
-- `fan.fish`: lets you switch the fan without a password (asks for it once). `fan.fish --remove` undoes it.
+- `fan.fish`: lets you switch the fan of HP and MSI laptops without a password (asks for it once). MSI needs the [msi-ec](https://github.com/BeardOverflow/msi-ec) driver first. `fan.fish --remove` undoes it.
 - `remove.fish`: takes everything away and restores what was there before.
 - `install.sh`: installs the packages below and runs `apply.fish`.
 - `packages-base.txt`: the desktop itself. `packages.txt`: what this setup adds to it. `packages-debian.txt`: the same for Debian.

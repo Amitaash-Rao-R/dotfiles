@@ -66,4 +66,4 @@ if [ -f /etc/network/interfaces ] && grep -hE '^[[:space:]]*iface' /etc/network/
     echo "One thing about the network: the installer of Debian set yours up in /etc/network/interfaces. It keeps working, but the Wi-Fi menu can't manage it."
     echo "To hand it over, put a # in front of every line there that is not about lo, restart, and pick your Wi-Fi with Super+W (cable connects by itself)."
 fi
-echo "Put wallpapers in ~/Pictures/Wallpapers. Optional: login.fish for a matching login screen, fan.fish for the fan of HP Victus laptops."
+echo "Put wallpapers in ~/Pictures/Wallpapers. Optional: login.fish for a matching login screen, fan.fish for the fan of HP Victus and MSI laptops."

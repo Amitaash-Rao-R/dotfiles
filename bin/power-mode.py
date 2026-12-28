@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Power mode (saver, balanced, performance) and the HP fan switch.
+"""Power mode (saver, balanced, performance) and the fan switch of HP and MSI laptops.
 
   power-mode.py            the button in the bar: prints an icon, and the popup text on the error channel (that is how tint2 reads it)
   power-mode.py menu       choose from a list
@@ -15,6 +15,7 @@ from gi.repository import Gio, GLib
 NAME, PATH = "org.freedesktop.UPower.PowerProfiles", "/org/freedesktop/UPower/PowerProfiles"
 LABEL = {"power-saver": ("Saver", "󰌪"), "balanced": ("Balanced", "󰾅"), "performance": ("Performance", "󰓅")}
 FAN = "󰈐"
+MSI = "/sys/devices/platform/msi-ec/cooler_boost"      # there only with the msi-ec driver
 CHANGED = (os.environ.get("XDG_RUNTIME_DIR") or "/tmp") + "/power-mode-changed"      # touched so the bar looks again
 
 
@@ -54,11 +55,12 @@ def fan_file():
         path = os.path.join(os.path.dirname(name), "pwm1_enable")
         if read(name) == "hp" and os.path.exists(path):
             return path
+    return MSI if os.path.exists(MSI) else None
 
 
 def fan_state():
     value = read(fan_file() or "")
-    return "not available" if value == "" else "full speed" if value == "0" else "automatic"
+    return "not available" if value == "" else "full speed" if value in ("0", "on") else "automatic"
 
 
 def toggle_fan():
@@ -68,7 +70,8 @@ def toggle_fan():
     if not os.access(path, os.W_OK):
         script = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "fan.fish").replace(os.path.expanduser("~"), "~")
         return subprocess.run(["notify-send", "The fan needs a one-time permission", f"Run this in a terminal: {script}"])
-    want = "2" if read(path) == "0" else "0"          # 0 = full speed, 2 = the laptop decides
+    full, auto = ("on", "off") if path == MSI else ("0", "2")          # auto = the laptop decides
+    want = auto if read(path) == full else full
     try:
         with open(path, "w") as f:
             f.write(want)
